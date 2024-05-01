@@ -1,0 +1,3 @@
+To download **Panbiotracks**, go to the [Releases page](https://github.com/cfnnmcg/panbiotracks/releases) and clic on the appropriate download for your operating system. Currently, the **Panbiotracks** executable is compatible with Microsoft Windows and GNU/Linux. A macOS version is on the way.
+
+The Windows executable is marked by the **win_x64** string, while **linux_x64** identifies the GNU/Linux one.
