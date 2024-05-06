@@ -2,8 +2,8 @@ Welcome to the **Panbiotracks** wiki! Here you'll find detailed information abou
 
 ## Pages
 
-- [Downloading Panbiotracks](https://github.com/cfnnmcg/panbiotracks/wiki/Downloading-Panbiotracks)
-- Running the program
-- Creating an individual track
-- Creating an internal generalized track
-- Creating a node
+1. [Downloading Panbiotracks](https://github.com/cfnnmcg/panbiotracks/wiki/Downloading-Panbiotracks)
+2. Running the program
+3. Creating an individual track
+4. Creating an internal generalized track
+5. Creating a node
