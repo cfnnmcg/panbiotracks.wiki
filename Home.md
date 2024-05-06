@@ -1,8 +1,8 @@
 Welcome to the Panbiotracks wiki! Here you'll find detailed information about the download, installation and usage of Panbiotracks.
 Pages
 
-1. [Downloading Panbiotracks](https://github.com/cfnnmcg/panbiotracks/wiki/Downloading-Panbiotracks)
-2. [Running the program](https://github.com/cfnnmcg/panbiotracks/wiki/Running-Panbiotracks)
+1. [Downloading Panbiotracks](https://github.com/cfnnmcg/panbiotracks/wiki/1.-Downloading-Panbiotracks)
+2. [Running the program](https://github.com/cfnnmcg/panbiotracks/wiki/2.-Running-Panbiotracks)
 3. Creating an individual track
 4. Creating an internal generalized track
 5. Creating a node
