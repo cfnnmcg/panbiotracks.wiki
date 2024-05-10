@@ -5,6 +5,6 @@ Pages
 
 1. [Downloading Panbiotracks](https://github.com/cfnnmcg/panbiotracks/wiki/1.-Downloading-Panbiotracks)
 2. [Running the program](https://github.com/cfnnmcg/panbiotracks/wiki/2.-Running-Panbiotracks)
-3. Creating an individual track
+3. [Creating an individual track](https://github.com/cfnnmcg/panbiotracks/wiki/3.-Creating-an-individual-track)
 4. Creating an internal generalized track
 5. Creating a node
