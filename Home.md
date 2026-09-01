@@ -1,3 +1,5 @@
+**THIS WIKI IS CURRENTLY IN THE PROCESS OF REWRITE TO REFLECT THE LATEST CHANGES TO THE SOFTWARE**
+
 Welcome to the **Panbiotracks** wiki! Here you'll find detailed information about the download, installation and usage of **Panbiotracks**.
 Pages
 
