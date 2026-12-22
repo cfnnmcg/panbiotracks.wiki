@@ -1,5 +1,6 @@
+# Panbiotracks Wiki
+
 Welcome to the **Panbiotracks** wiki. Here you'll find detailed information about the usage of **Panbiotracks**.
-Pages
 
 ## Pages
 
